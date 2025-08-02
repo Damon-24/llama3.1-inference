@@ -13,3 +13,6 @@ __pycache__/
 *.log
 *.tmp
 .env
+models/
+*.safetensors
+*.pth
