@@ -1,0 +1,15 @@
+# 忽略模型权重文件
+models/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 其他可选忽略
+*.log
+*.tmp
+.env
